@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desafios</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- MENU LATERAL -->
+<aside class="sidebar">
+
+    <div class="logo">
+        <div class="logo-icone">P</div>
+
+        <div class="logo-texto">
+            <h2>Pausaê</h2>
+            <span>MAIS VIDA. MENOS TELA.</span>
+        </div>
+    </div>
+
+    <p class="titulo-menu">SEU ESPAÇO DE EQUILÍBRIO</p>
+
+    <nav class="menu-lateral">
+
+        <a href="#" class="item-menu">
+            <span>⌂</span> Meu painel
+        </a>
+
+        <a href="#" class="item-menu">
+            <span>＋</span> Novo registro
+        </a>
+
+        <a href="#" class="item-menu">
+            <span>▦</span> Histórico
+        </a>
+
+        <a href="#" class="item-menu">
+            <span>♧</span> Meu progresso
+        </a>
+
+        <a href="#" class="item-menu selecionado">
+            <span>♜</span> Desafios
+            <small>7</small>
+        </a>
+
+        <a href="#" class="item-menu">
+            <span>♙</span> Recompensas
+        </a>
+
+        <a href="#" class="item-menu">
+            <span>♧</span> Meu personagem
+        </a>
+
+        <a href="#" class="item-menu">
+            <span>▤</span> Aprenda
+        </a>
+
+        <a href="#" class="item-menu">
+            <span>♙</span> Meu perfil
+        </a>
+
+    </nav>
+
+    <div class="mensagem-sidebar">
+        <span>♧</span>
+        <h3>Pequenas pausas.<br>Grandes mudanças.</h3>
+        <p>Seu bem-estar começa com um momento para você.</p>
+    </div>
+
+    <div class="menu-inferior">
+
+        <a href="#" class="item-menu">
+            <span>☷</span> Configurações
+        </a>
+
+        <a href="#" class="item-menu">
+            <span>ⓘ</span> Conheça o Pausaê
+        </a>
+
+    </div>
+
+    <div class="usuario-sidebar">
+        <div class="avatar">J</div>
+
+        <div>
+            <strong>Visitante</strong>
+            <p>Entre no seu ritmo</p>
+        </div>
+
+        <span>→</span>
+    </div>
+
+</aside>
+    <main class="pagina">
+      <!-- CABEÇALHO -->
+<header class="cabecalho">
+
+    <div class="identidade">
+        <p class="nome">Desafios</p>
+
+        <span class="separador"></span>
+
+        <p class="slogan">Um passo de cada vez.</p>
+    </div>
+
+    <div class="acoes">
+
+        <span class="modo">✧ Modo demonstração</span>
+
+        <button class="notificacao">♧</button>
+
+        <button class="perfil">J</button>
+
+    </div>
+
+</header>
+
+      <!-- APRESENTAÇÃO -->
+      <section class="apresentacao">
+        <h1>Mais vida acontece la fora.</h1>
+        <p>
+          Descubra eventos e experiências presenciais, no seu ritmo. Seu próximo
+          encontro pode começar com uma pequena pausa.
+        </p>
+      </section>
+
+      <!-- AVISO E LINKS -->
+      <section class="informacoes">
+        <p class="aviso">
+          ⓘ Você está explorando dados de demonstração, não o uso real do seu
+          celular.
+        </p>
+        <div class="links">
+          <a href="#painel-vazio">Ver painel vazio</a>
+          <a href="criar-conta"> Criar minha conta</a>
+        </div>
+      </section>
+
+      <!-- PROGRESSO -->
+      <section class="progresso">
+        <div class="trofeu">🏆</div>
+        <div class="progresso-info">
+          <h2>Nível 1 · Primeiros passos</h2>
+          <p>
+            1 conquistas registradas, incluindo desafios anteriores. Seu
+            progresso continua com você.
+          </p>
+            <div class="barra-progresso">
+          <div class="barra-preenchida"></div>
+        </div>
+        <p class="xp">10 XP</p>
+        </div>
+      </section>
+
+      <!-- AVISO INFORMATIVO -->
+      <section class="aviso-inspiracao">
+        <p class="titulo-aviso">
+          ⓘ Inspiração, sem informações inventadas como se fossem reais.
+        </p>
+
+        <p>
+          Os eventos iniciais são demonstrativos. Organizações, datas, horários,
+          endereços e preços são exemplos, não uma programação confirmada. As
+          imagens foram geradas por IA e são apenas ilustrativas. Não realizamos
+          inscrições nem verificamos presença.
+        </p>
+      </section>
+
+      <!-- PAINEL DE FILTROS -->
+      <section class="painel-filtros">
+        <div class="titulo-filtros">
+          <p>⌕ Encontre algo que combine com você</p>
+        </div>
+
+        <div class="grade-filtros">
+          <!-- CATEGORIA -->
+          <div class="campo">
+            <label for="categoria">Categoria</label>
+
+            <select id="categoria">
+              <option value="">Todas as categorias</option>
+              <option value="esportes">Esportes</option>
+              <option value="cultura">Cultura</option>
+              <option value="gastronomia">Gastronomia</option>
+              <option value="aventura">Aventura</option>
+              <option value="social">Social</option>
+            </select>
+          </div>
+
+          <!-- DATA -->
+          <div class="campo">
+            <label for="data">Data</label>
+
+            <input type="date" id="data" />
+          </div>
+
+          <!-- LOCALIZAÇÃO -->
+          <div class="campo">
+            <label for="local">Cidade, bairro ou endereço</label>
+
+            <input
+              type="text"
+              id="local"
+              placeholder="Ex.: São Paulo ou Centro"
+            />
+          </div>
+
+          <!-- PARTICIPAÇÃO -->
+          <div class="campo">
+            <label for="participacao">Minha participação</label>
+
+            <select id="participacao">
+              <option value="">Todos os eventos</option>
+              <option value="participando">Estou participando</option>
+              <option value="interessado">Tenho interesse</option>
+              <option value="nao-participando">Não estou participando</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- RODAPÉ DOS FILTROS -->
+        <div class="rodape-filtros">
+          <p class="texto-localizacao">
+            Localização informada por você, sem acesso automático ao GPS.
+          </p>
+
+          <button class="limpar-filtros" type="button">↻ Limpar filtros</button>
+        </div>
+      </section>
+
+      <!-- LISTAGEM DE EXPERIÊNCIAS -->
+      <section class="lista-experiencias">
+        <!-- TÍTULO DA LISTAGEM -->
+        <div class="cabecalho-experiencias">
+          <h2>Um convite para viver o agora.</h2>
+          <p>7 experiências nesta seleção</p>
+        </div>
+
+        <!-- CARDS DOS EVENTOS -->
+        <div class="grade-eventos">
+          <!-- EVENTO 1 -->
+          <article class="card-evento">
+            <div class="imagem-evento">
+              <img
+                src="/imagens/feira.jpeg"
+                alt="Exposição criativa na praça"
+              />
+
+              <span class="selo-demonstrativo">Demonstrativo</span>
+            </div>
+
+            <div class="conteudo-evento">
+              <div class="categoria-xp">
+                <p class="categoria">Cultura</p>
+                <p class="xp-evento">✧ +20 XP</p>
+              </div>
+
+              <h3>Exposição criativa na praça</h3>
+
+              <p class="organizacao">
+                ▤ Coletivo Vizinhança Criativa · organização fictícia
+              </p>
+
+              <p class="descricao-evento">
+                Um exemplo de exposição comunitária de arte e artesanato, com
+                espaço para conhecer novas ideias. Organização, programação e
+                endereço são fictícios e não devem orientar uma visita real.
+              </p>
+
+              <div class="detalhes-evento">
+                <p>▦ 28 de nov. de 2026</p>
+                <p class="detalhe-secundario">
+                  15:00 às 17:00 · Brasília · exemplo
+                </p>
+
+                <p>♧ São Paulo · Centro</p>
+                <p class="detalhe-secundario">
+                  Praça dos Encontros, 70 — endereço fictício
+                </p>
+              </div>
+
+              <p class="preco-evento">Gratuito · exemplo</p>
+
+              <button class="botao-detalhes" type="button">
+                Ver detalhes →
+              </button>
+
+              <button class="botao-participar" type="button">
+                ♙ Participar e ganhar XP
+              </button>
+            </div>
+          </article>
+
+          <!-- EVENTO 2 -->
+          <article class="card-evento">
+            <div class="imagem-evento">
+              <img
+                src="/imagens/cinema.jpeg"
+                alt="Sessão comunitária de cinema"
+              />
+
+              <span class="selo-demonstrativo">Demonstrativo</span>
+            </div>
+
+            <div class="conteudo-evento">
+              <div class="categoria-xp">
+                <p class="categoria">Cinema</p>
+                <p class="xp-evento">✧ +15 XP</p>
+              </div>
+
+              <h3>Uma sessão de cinema, um novo olhar</h3>
+
+              <p class="organizacao">
+                ▤ Centro Cultural Horizonte · organização fictícia
+              </p>
+
+              <p class="descricao-evento">
+                Um exemplo de sessão comunitária gratuita para descobrir
+                histórias e conversar depois do filme. Não há sessão ou
+                instituição real confirmada.
+              </p>
+
+              <div class="detalhes-evento">
+                <p>▦ 29 de nov. de 2026</p>
+                <p class="detalhe-secundario">
+                  19:00 às 21:00 · Brasília · exemplo
+                </p>
+
+                <p>♧ São Paulo · Centro</p>
+                <p class="detalhe-secundario">
+                  Rua dos Encontros, 120 — endereço fictício
+                </p>
+              </div>
+
+              <p class="preco-evento">Gratuito · exemplo</p>
+
+              <button class="botao-detalhes" type="button">
+                Ver detalhes →
+              </button>
+
+              <button class="botao-participar" type="button">
+                ♙ Participar e ganhar XP
+              </button>
+            </div>
+          </article>
+      <!--EVENTO 3-->
+      <article class="card-evento">
+        <div class="imagem-evento">
+          <img
+            src="/imagens/imagem cinema ar livre.jpeg"
+            alt="Cinema ao ar livre"
+          />
+
+          <span class="selo-demonstrativo">Demonstrativo</span>
+        </div>
+
+        <div class="conteudo-evento">
+          <div class="categoria-xp">
+            <p class="categoria">Cinema</p>
+            <p class="xp-evento">✧ +15 XP</p>
+          </div>
+
+          <h3>Cinema sob as estrelas</h3>
+
+          <p class="organizacao">
+            ▤ Coletivo Tela Aberta · organização fictícia
+          </p>
+
+          <p class="descricao-evento">
+            Imagine uma noite de cinema ao ar livre, com mantas e boas
+            companhias. Esta programação é fictícia e não representa um evento
+            agendado em um parque real.
+          </p>
+
+          <div class="detalhes-evento">
+            <p>▦ 30 de nov. de 2026</p>
+            <p class="detalhe-secundario">
+              18:00 às 20:00 · Brasília · exemplo
+            </p>
+
+            <p>♧ Campinas · Jardim das Flores</p>
+            <p class="detalhe-secundario">
+              Parque dos Ipês, Alameda da Lua, 40 — endereço fictício
+            </p>
+          </div>
+
+          <p class="preco-evento">Gratuito · exemplo</p>
+
+          <button class="botao-detalhes" type="button">Ver detalhes →</button>
+
+          <button class="botao-participar" type="button">
+            ♙ Participar e ganhar XP
+          </button>
+        </div>
+      </article>
+      <!--EVENTO 4-->
+      <article class="card-evento">
+        <div class="imagem-evento">
+          <img src="/imagens/imagem praça.jpeg" alt="Roda Cultural" />
+
+          <span class="selo-demonstrativo">Demonstrativo</span>
+        </div>
+
+        <div class="conteudo-evento">
+          <div class="categoria-xp">
+            <p class="categoria">Cultura</p>
+            <p class="xp-evento">✧ +20 XP</p>
+          </div>
+
+          <h3>Cultura que ocupa a praça</h3>
+
+          <p class="organizacao">
+            ▤ Associação Cultural Entrelaços · organização fictícia
+          </p>
+
+          <p class="descricao-evento">
+            Um encontro cultural demonstrativo com música acústica e conversa
+            entre vizinhos. Data, organização e local são exemplos, não uma
+            oportunidade confirmada.
+          </p>
+
+          <div class="detalhes-evento">
+            <p>▦ 01 de dez. de 2026</p>
+            <p class="detalhe-secundario">
+              16:00 às 18:00 · Brasília · exemplo
+            </p>
+
+            <p>♧ São Paulo · Zona Oeste</p>
+            <p class="detalhe-secundario">
+              Praça do Reencontro, 55 — endereço fictício
+            </p>
+          </div>
+
+          <p class="preco-evento">Gratuito · exemplo</p>
+
+          <button class="botao-detalhes" type="button">Ver detalhes →</button>
+
+          <button class="botao-participar" type="button">
+            ♙ Participar e ganhar XP
+          </button>
+        </div>
+      </article>
+      <!--EVENTO 5-->
+      <article class="card-evento">
+        <div class="imagem-evento">
+          <img
+            src="/imagens/imagem caminhada.jpeg"
+            alt="Caminhada ao ar livre"
+          />
+
+          <span class="selo-demonstrativo">Demonstrativo</span>
+        </div>
+
+        <div class="conteudo-evento">
+          <div class="categoria-xp">
+            <p class="categoria">Movimento e bem-estar</p>
+            <p class="xp-evento">✧ +10 XP</p>
+          </div>
+
+          <h3>Um respiro e um passo no parque</h3>
+
+          <p class="organizacao">
+            ▤ Grupo Movimento Gentil · organização fictícia
+          </p>
+
+          <p class="descricao-evento">
+            Exemplo de atividade leve de caminhada e alongamento em grupo.
+            Respeite seus limites e procure orientação adequada; não há
+            atividade real organizada neste endereço.
+          </p>
+
+          <div class="detalhes-evento">
+            <p>▦ 02 de dez. de 2026</p>
+            <p class="detalhe-secundario">
+              08:00 às 10:00 · Brasília · exemplo
+            </p>
+
+            <p>♧ Santos · Jardim do Mar</p>
+            <p class="detalhe-secundario">
+              Parque da Presença, Entrada do Sol, 10 — endereço fictício
+            </p>
+          </div>
+
+          <p class="preco-evento">Gratuito · exemplo</p>
+
+          <button class="botao-detalhes" type="button">Ver detalhes →</button>
+
+          <button class="botao-participar" type="button">
+            ♙ Participar e ganhar XP
+          </button>
+        </div>
+      </article>
+      <!--EVENTO 6-->
+      <article class="card-evento">
+        <div class="imagem-evento">
+          <img
+            src="/imagens/imagem artesanato.jpeg"
+            alt="Pintura e Artesanato"
+          />
+
+          <span class="selo-demonstrativo">Demonstrativo</span>
+        </div>
+
+        <div class="conteudo-evento">
+          <div class="categoria-xp">
+            <p class="categoria">Arte e criatividade</p>
+            <p class="xp-evento">✧ +25 XP</p>
+          </div>
+
+          <h3>Mãos na arte, presença no agora</h3>
+
+          <p class="organizacao">
+            ▤ Ateliê Mãos Abertas · organização fictícia
+          </p>
+
+          <p class="descricao-evento">
+            Uma oficina demonstrativa de pintura e cerâmica para explorar a
+            criatividade. O valor, os materiais e a programação são apenas
+            exemplos. Não há inscrição real.
+          </p>
+
+          <div class="detalhes-evento">
+            <p>▦ 03 de dez. de 2026</p>
+            <p class="detalhe-secundario">
+              14:00 às 16:00 · Brasília · exemplo
+            </p>
+
+            <p>♧ Campinas · Centro</p>
+            <p class="detalhe-secundario">
+              Rua das Cores, 215 — endereço fictício
+            </p>
+          </div>
+
+          <p class="preco-evento2">R$ 15,00 · valor ilustrativo · exemplo</p>
+
+          <button class="botao-detalhes" type="button">Ver detalhes →</button>
+
+          <button class="botao-participar" type="button">
+            ♙ Participar e ganhar XP
+          </button>
+        </div>
+      </article>
+      <!--EVENTO 7-->
+      <article class="card-evento">
+        <div class="imagem-evento">
+          <img src="/imagens/feira.jpeg" alt="Feira Artesanato" />
+
+          <span class="selo-demonstrativo">Demonstrativo</span>
+        </div>
+
+        <div class="conteudo-evento">
+          <div class="categoria-xp">
+            <p class="categoria">Feiras e comunidade</p>
+            <p class="xp-evento">✧ +15 XP</p>
+          </div>
+
+          <h3>Feira criativa da vizinhança</h3>
+
+          <p class="organizacao">
+            ▤ Coletivo Feira dos Afetos · organização fictícia
+          </p>
+
+          <p class="descricao-evento">
+            Exemplo de feira comunitária com artesanato, flores e encontros. Não
+            há feira confirmada; o preço de entrada e o endereço são fictícios.
+          </p>
+
+          <div class="detalhes-evento">
+            <p>▦ 04 de dez. de 2026</p>
+            <p class="detalhe-secundario">
+              10:00 às 12:00 · Brasília · exemplo
+            </p>
+
+            <p>♧ São Paulo · Zona Norte</p>
+            <p class="detalhe-secundario">
+              Praça dos Saberes, 88 — endereço fictício
+            </p>
+          </div>
+
+          <p class="preco-evento2">R$ 10,00 · valor ilustrativo · exemplo</p>
+
+          <button class="botao-detalhes" type="button">Ver detalhes →</button>
+
+          <button class="botao-participar" type="button">
+            ♙ Participar e ganhar XP
+          </button>
+        </div>
+      </article>
+        </div>
+      </section>
+    </div>
+
+<!-- AVISO DE PARTICIPAÇÃO -->
+<section class="aviso-participacao">
+    <span class="icone-aviso">♧</span>
+
+    <p>
+        A participação é autodeclarada. Confirmar não realiza inscrição,
+        não reserva vagas e não comprova presença. Exemplos podem gerar
+        uma conclusão demonstrativa na conta, sempre com a mesma recompensa
+        sem repetição de XP.
+    </p>
+</section>
+
+
+<!-- RODAPÉ -->
+<footer class="rodape">
+
+    <div class="rodape-superior">
+        <p>Feito para você se reconectar com a vida ♡</p>
+
+        <div class="links-rodape">
+            <a href="#">Privacidade</a>
+            <a href="#">Termos de uso</a>
+            <span>© 2026 Pausaê</span>
+        </div>
+    </div>
+
+</footer>
+    </main>
+  </body>
+</html>
